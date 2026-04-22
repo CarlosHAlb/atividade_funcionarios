@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "nome": "Mariana Souza",
+    "cargo": "Atendente",
+    "salario": 1850.50,
+    "dataContatacao": "2022-03-15",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/4140/4140047.png"
+  },
+  {
+    "id": 2,
+    "nome": "Carlos Pereira",
+    "cargo": "Lavador",
+    "salario": 2100.00,
+    "dataContatacao": "2021-11-02",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/4140/4140052.png"
+  },
+  {
+    "id": 3,
+    "nome": "Fernanda Lima",
+    "cargo": "Passadeira",
+    "salario": 1950.75,
+    "dataContatacao": "2023-01-20",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/4140/4140060.png"
+  },
+  {
+    "id": 4,
+    "nome": "João Batista",
+    "cargo": "Gerente",
+    "salario": 3500.00,
+    "dataContatacao": "2020-08-10",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+  },
+  {
+    "id": 5,
+    "nome": "Aline Rocha",
+    "cargo": "Auxiliar de Lavanderia",
+    "salario": 1700.00,
+    "dataContatacao": "2024-02-05",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/4140/4140054.png"
+  },
+  {
+    "id": 6,
+    "nome": "Ricardo Alves",
+    "cargo": "Motorista",
+    "salario": 2200.30,
+    "dataContatacao": "2022-07-18",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/4140/4140048.png"
+  },
+  {
+    "id": 7,
+    "nome": "Patrícia Gomes",
+    "cargo": "Atendente",
+    "salario": 1820.00,
+    "dataContatacao": "2023-06-12",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/1995/1995574.png"
+  },
+  {
+    "id": 8,
+    "nome": "Eduardo Martins",
+    "cargo": "Técnico de Manutenção",
+    "salario": 2800.90,
+    "dataContatacao": "2021-04-25",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/4140/4140046.png"
+  },
+  {
+    "id": 9,
+    "nome": "Juliana Freitas",
+    "cargo": "Passadeira",
+    "salario": 2000.00,
+    "dataContatacao": "2022-09-30",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/4140/4140051.png"
+  },
+  {
+    "id": 10,
+    "nome": "Lucas Ribeiro",
+    "cargo": "Auxiliar de Lavanderia",
+    "salario": 1750.60,
+    "dataContatacao": "2024-05-14",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/1995/1995578.png"
+  }
+]
